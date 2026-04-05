@@ -1,0 +1,55 @@
+body{
+ margin: 1;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #c3a3;
+    font-style: italic;
+}
+
+
+header{
+    background-color: #566a7e;
+     color: white;
+}
+
+nav{
+     background-color: #bac4ce;
+    text-align: center;
+    padding: 5px;
+}
+
+
+main{
+      padding: 50px;
+}
+
+
+
+h2{
+     color: #2e6ead;
+}
+
+
+p{
+    font-size: 20px;line-height: 1.6;
+}
+
+
+ol{
+    font-size: 20PX; 
+}
+
+
+
+ul{
+    font-size: 20PX;
+}
+
+
+
+
+
+
+footer{
+     background-color: #2C3E50;
+    color: white;text-align: center;
+}
